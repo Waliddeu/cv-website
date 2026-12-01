@@ -45,7 +45,7 @@
         }
 
         .photo {
-            background: center / cover no-repeat url("pp_walid.jpg");
+            background: center / cover no-repeat url("photo.jpg");
         }
 
         .divider {
@@ -75,12 +75,9 @@
 
         <!-- PHOTO: save your picture as "photo.jpg" next to this file.
              Until then, the letter "W" is shown. -->
-        <div class="photo-frame rounded-circle p-2 mb-4">
-            <div class="position-relative w-100 h-100 rounded-circle overflow-hidden bg-body-tertiary">
-                <span class="position-absolute top-50 start-50 translate-middle display-3 font-serif text-gold" aria-hidden="true">W</span>
-                <div class="photo position-absolute top-0 start-0 w-100 h-100" role="img" aria-label="Photo of Walid"></div>
-            </div>
-        </div>
+        <img src="photo.jpg" alt="Photo of Walid"
+            class="position-absolute top-0 start-0 w-100 h-100"
+            style="object-fit: cover;">
 
         <!-- NAME AND JOB TITLE -->
         <h1 class="display-3 font-serif fw-normal mb-3">Walid</h1>
